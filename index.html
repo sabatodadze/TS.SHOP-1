@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TS.SHOP — გეიმინგ პერიფერია თბილისში | მუხიანი</title>
+<meta name="description" content="შეიძინე Razer, HyperX და Logitech G-ის კლავიატურები, მაუსები, ყურსასმენები, მიკროფონები და მაუსპადები TS.SHOP-ში, თბილისში, მუხიანში.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ka_GE">
+<meta property="og:site_name" content="TS.SHOP">
+<meta property="og:title" content="TS.SHOP — გეიმინგ პერიფერია თბილისში | მუხიანი">
+<meta property="og:description" content="Razer, HyperX და Logitech G-ის კლავიატურები, მაუსები, ყურსასმენები, მიკროფონები და მაუსპადები.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TS.SHOP — გეიმინგ პერიფერია თბილისში | მუხიანი">
+<meta name="twitter:description" content="Razer, HyperX და Logitech G-ის კლავიატურები, მაუსები, ყურსასმენები, მიკროფონები და მაუსპადები.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "TS.SHOP",
+  "description": "გეიმინგ პერიფერია თბილისში, მუხიანში.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "მუხიანი, თბილისი",
+    "addressCountry": "GE"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "თბილისი"
+  },
+  "currenciesAccepted": "GEL"
+}
+</script>
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="tailwind.css">
+</head>
+<body class="min-h-screen">
+
+<header class="header" id="header">
+  <nav class="nav mx-auto flex w-full items-center">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <a class="logo" href="#top">TS<span>.</span>SHOP</a>
+
+    <div class="navlinks">
+      <a href="#top">მთავარი</a>
+      <a href="#delivery">მიწოდება</a>
+      <a href="#why">ჩვენს შესახებ</a>
+      <a href="#featured">პოპულარული</a>
+    </div>
+
+    <button class="contact-btn" onclick="openContact()">
+      ✉ კონტაქტი
+    </button>
+
+    <button class="cart" id="cartBtn">
+      🛒 კალათა (<span id="cartCount">0</span>)
+    </button>
+
+    <label for="menu-toggle" class="burger" aria-label="მენიუ">
+      <span></span><span></span><span></span>
+    </label>
+  </nav>
+
+</header>
+
+<section class="hero mx-auto grid w-full grid-cols-[1.2fr_.8fr] items-center gap-[42px] max-[850px]:grid-cols-1 max-[850px]:min-h-0"><div><span class="badge">GAMING • PC • ACCESSORIES</span><h1>მოგესალმებით<br>TS.SHOP-ში</h1><p>კომპიუტერული პერიფერიის საუკეთესო მაღაზია — კლავიატურები, მაუსები, ყურსასმენები და სხვა აქსესუარები შენი იდეალური setup-ისთვის.</p><div class="hero-buttons"><button class="btn primary" id="openShop">🛍️ შეიძინე საუკეთესო პერიფერია</button></div></div><div class="hero-card" id="brandCarousel"><button class="brand-slide" id="brandSlide" type="button" aria-label="ბრენდის მიკროფონის ნახვა"></button><div class="brand-controls"><button class="brand-arrow" id="brandPrev" type="button" aria-label="წინა ბრენდი">‹</button><div class="brand-dots" id="brandDots"></div><button class="brand-arrow" id="brandNext" type="button" aria-label="შემდეგი ბრენდი">›</button></div></div></section>
+<section class="section mx-auto w-full" id="featured"><div class="section-head"><div><h2>პოპულარული პროდუქტები</h2><p>ყველაზე ხშირად არჩეული პერიფერია შენი setup-ისთვის.</p></div><button class="btn secondary" id="featuredAll" type="button">ყველა პროდუქტი →</button></div><div class="products featured-grid grid grid-cols-3 gap-5 max-[850px]:grid-cols-2 max-[560px]:grid-cols-1" id="featuredGrid"></div></section>
+<section class="section mx-auto w-full" id="delivery"><div class="section-head"><div><h2>სწრაფი და მარტივი მიწოდება</h2><p>შეუკვეთე მარტივად — მიწოდების დეტალებს წინასწარ შეგითანხმებთ.</p></div></div><div class="delivery-grid grid grid-cols-3 gap-4 max-[850px]:grid-cols-1"><article class="delivery-card"><div class="delivery-icon">🛍️</div><h3>1. აირჩიე პროდუქტი</h3><p>გახსენი მაღაზია, დაათვალიერე კატეგორიები და სასურველი ნივთი კალათაში დაამატე.</p></article><article class="delivery-card"><div class="delivery-icon">📦</div><h3>2. შეათანხმე მიწოდება</h3><p>მიწოდება უფასოა. თბილისში შეკვეთას მიიღებ 1 სამუშაო დღეში, რეგიონებში — მაქსიმუმ 3 სამუშაო დღეში.</p></article><article class="delivery-card"><div class="delivery-icon">🚚</div><h3>3. მიიღე შენი შეკვეთა</h3><p>შეკვეთა შეთანხმებულ მისამართზე მოგეწოდება. დრო დამოკიდებულია მისამართსა და ხელმისაწვდომობაზე.</p></article></div></section>
+
+<section class="section mx-auto w-full" id="why"><div class="section-head"><div><h2>ჩვენ შესახებ</h2><p>TS.SHOP — გეიმინგ პერიფერია თბილისში, მუხიანში.</p></div></div><div class="about-grid grid grid-cols-2 gap-4 max-[560px]:grid-cols-1"><article class="delivery-card about-card"><div class="delivery-icon">📍</div><h3>მდებარეობა</h3><p>თბილისი, მუხიანი. რუკაზე ნაჩვენებია უბნის მიახლოებითი მდებარეობა.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Mukhiani%2C%20Tbilisi" target="_blank" rel="noopener">მუხიანი რუკაზე ნახე ↗</a></article><article class="delivery-card about-card"><div class="delivery-icon">🕙</div><h3>სამუშაო საათები</h3><p>ვიხსნებით დილის 10:00-ზე და ვიკეტებით საღამოს 20:00-ზე.</p><strong class="hours">10:00 — 20:00</strong></article><div class="map-hint">რუკაზე მიიტანე მაუსი და Ctrl-ის დაჭერით დაატრიალე ბორბალი — მიახლოება / დაშორება</div><div class="about-map"><iframe title="მუხიანი, თბილისი — რუკა" src="https://maps.google.com/maps?q=Mukhiani%2C%20Tbilisi&amp;z=14&amp;output=embed&amp;scrollwheel=1" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section></main>
+<footer class="footer">© 2026 TS.SHOP — Computer Peripherals</footer>
+<div class="shop-window" id="shopWindow" role="dialog" aria-modal="true" aria-labelledby="shopHeading"><header class="header"><nav class="nav shop-nav"><button class="back" id="closeShop">← მთავარი</button><a class="logo" href="#shopHeading">TS<span>.</span>SHOP</a><button class="cart" id="shopCartBtn">🛒 კალათა (<span class="cartCount">0</span>)</button></nav></header><div class="shop-title"><h2 id="shopHeading">მაღაზია</h2><p>იპოვე შენი setup-ისთვის საუკეთესო პერიფერია</p></div><div class="shop-brands" role="group" aria-label="აირჩიე ბრენდი"><button class="shop-brand" type="button" data-shop-brand="Razer"><span class="shop-brand-mark razer-mark">R</span><span class="shop-brand-copy"><strong>Razer</strong><small>გეიმინგ პერიფერია</small></span><span class="shop-brand-arrow" aria-hidden="true">↗</span></button><button class="shop-brand" type="button" data-shop-brand="HyperX"><span class="shop-brand-mark hyperx-mark">HX</span><span class="shop-brand-copy"><strong>HyperX</strong><small>გეიმინგ პერიფერია</small></span><span class="shop-brand-arrow" aria-hidden="true">↗</span></button><button class="shop-brand" type="button" data-shop-brand="Logitech G"><span class="shop-brand-mark logitech-mark">G</span><span class="shop-brand-copy"><strong>Logitech G</strong><small>გეიმინგ პერიფერია</small></span><span class="shop-brand-arrow" aria-hidden="true">↗</span></button></div><section class="section mx-auto w-full"><details id="shopSidebar" class="shop-sidebar" open><summary class="mobile-filter-toggle"><span>კატეგორიები და ფასი</span><span class="filter-chevron" aria-hidden="true">⌄</span></summary><div class="categories" id="categories"><button class="cat active" data-filter="all">ყველა</button><div class="cat-menu"><button class="cat" data-filter="keyboard">კლავიატურები <span aria-hidden="true">⌄</span></button><div class="cat-submenu" aria-label="კლავიატურის ბრენდები"><button type="button" data-brand-category="Razer">Razer</button><button type="button" data-brand-category="HyperX">HyperX</button><button type="button" data-brand-category="Logitech G">Logitech G</button></div></div><div class="cat-menu"><button class="cat" data-filter="mouse">მაუსები <span aria-hidden="true">⌄</span></button><div class="cat-submenu" aria-label="მაუსის ბრენდები"><button type="button" data-brand-category="Razer" data-category="mouse">Razer</button><button type="button" data-brand-category="HyperX" data-category="mouse">HyperX</button><button type="button" data-brand-category="Logitech G" data-category="mouse">Logitech G</button></div></div><div class="cat-menu"><button class="cat" data-filter="headset">ყურსასმენები <span aria-hidden="true">⌄</span></button><div class="cat-submenu" aria-label="ყურსასმენის ბრენდები"><button type="button" data-brand-category="Razer" data-category="headset">Razer</button><button type="button" data-brand-category="HyperX" data-category="headset">HyperX</button><button type="button" data-brand-category="Logitech G" data-category="headset">Logitech G</button></div></div><div class="cat-menu"><button class="cat" data-filter="microphone">მიკროფონები <span aria-hidden="true">⌄</span></button><div class="cat-submenu" aria-label="მიკროფონის ბრენდები"><button type="button" data-brand-category="Razer" data-category="microphone">Razer</button><button type="button" data-brand-category="HyperX" data-category="microphone">HyperX</button><button type="button" data-brand-category="Logitech G" data-category="microphone">Logitech G</button></div></div><div class="cat-menu"><button class="cat" data-filter="mousepad">მაუსპადი <span aria-hidden="true">⌄</span></button><div class="cat-submenu" aria-label="მაუსპადის ბრენდები"><button type="button" data-brand-category="Razer" data-category="mousepad">Razer</button><button type="button" data-brand-category="HyperX" data-category="mousepad">HyperX</button><button type="button" data-brand-category="Logitech G" data-category="mousepad">Logitech G</button></div></div></div><div class="price-filter" aria-label="ფასის ფილტრი"><h3>ფასი</h3><div class="price-range" id="priceRange"><div class="price-track"></div><div class="price-fill" id="priceFill"></div><input class="price-slider" id="minPriceSlider" type="range" aria-label="მინიმალური ფასი"><input class="price-slider" id="maxPriceSlider" type="range" aria-label="მაქსიმალური ფასი"></div><div class="price-filter-row"><span>ფასი: <strong id="minPriceLabel"></strong> ₾ — <strong id="maxPriceLabel"></strong> ₾</span><button class="price-apply" id="applyPriceFilter" type="button">ფილტრი</button></div></div></details><div class="catalog-content"><div class="catalog-toolbar"><label class="search-control"><span>ძიება</span><input id="productSearch" type="search" placeholder="მაგ. მაუსი ან Razer" autocomplete="off"></label><label class="sort-control"><span>დალაგება</span><select id="productSort"><option value="featured">რჩეული</option><option value="price-low">ფასი: დაბლიდან მაღლა</option><option value="price-high">ფასი: მაღლიდან დაბლა</option></select></label><span class="product-count" id="productCount" aria-live="polite"></span><button class="favorites-toggle" id="favoritesToggle" type="button" aria-pressed="false">♡ რჩეულები <span id="favoriteCount">0</span></button></div><div class="compare-bar" id="compareBar" hidden><span id="compareStatus">აირჩიე პროდუქტები შესადარებლად</span><div><button class="compare-clear" id="clearCompare" type="button">გასუფთავება</button><button class="compare-open" id="openCompare" type="button" disabled>შედარება (<span id="compareCount">0</span>)</button></div></div><div class="products" id="productGrid"></div></div></section><footer class="footer">© 2026 TS.SHOP — Computer Peripherals</footer></div>
+<div class="detail-window" id="detailWindow" role="dialog" aria-modal="true" aria-labelledby="detailName">
+  <div class="detail-card">
+    <button class="detail-close" id="closeDetail" aria-label="დახურვა">✕</button>
+    <div class="detail-photo" id="detailPhoto"></div>
+    <div class="detail-info">
+      <span class="tag" id="detailCategory">მიკროფონი</span>
+      <h2 id="detailName"></h2>
+      <div class="price" id="detailPrice"></div>
+      <p id="detailDescription"></p><div class="detail-meta" id="detailMeta"></div>
+      <strong>აირჩიე ფერი:</strong>
+      <div class="color-options" id="colorOptions"></div>
+      <p id="selectedColor">არჩეული ფერი: შავი</p>
+      <button class="add detail-add" id="detailAdd">+ კალათაში დამატება</button>
+    </div>
+  </div>
+</div>
+<div class="cart-window" id="cartWindow" aria-hidden="true"><div class="cart-backdrop" data-close-cart></div><section class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartHeading"><header class="cart-heading"><div><h2 id="cartHeading">შენი კალათა</h2><p id="cartSummary">პროდუქტები: 0</p></div><button class="cart-close" id="closeCart" aria-label="კალათის დახურვა">×</button></header><div class="cart-items" id="cartItems"></div><footer class="cart-footer"><div class="cart-total"><span>ჯამი</span><strong id="cartTotal">0 ₾</strong></div><button class="continue-shopping" id="continueShopping">← კალათიდან გამოსვლა</button><button class="checkout" id="checkoutBtn">შეკვეთის გაფორმება</button><p class="checkout-note">შეკვეთის გასაგზავნად საკონტაქტო არხი უნდა იყოს მითითებული.</p></footer></section></div><div class="checkout-window" id="checkoutWindow" aria-hidden="true"><div class="checkout-backdrop" data-close-checkout></div><section class="checkout-panel" role="dialog" aria-modal="true" aria-labelledby="checkoutHeading"><header class="checkout-heading"><div><h2 id="checkoutHeading">შეკვეთის დეტალები</h2><p>შეავსე მიწოდებისთვის საჭირო ინფორმაცია</p></div><button class="cart-close" id="closeCheckout" type="button" aria-label="ფორმის დახურვა">×</button></header><form id="checkoutForm"><div class="checkout-fields"><label>სახელი და გვარი<input id="checkoutName" name="name" autocomplete="name" required></label><label>ტელეფონი<input id="checkoutPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[+0-9 ()-]{9,20}" placeholder="+995 5XX XX XX XX" required></label><label>მისამართი<input id="checkoutAddress" name="address" autocomplete="street-address" required></label><label>დამატებითი ინფორმაცია <span>(არასავალდებულო)</span><textarea id="checkoutNote" name="note" rows="3" placeholder="სასურველი დრო ან სხვა დეტალი"></textarea></label></div><div class="checkout-order-total"><span>შეკვეთის ჯამი</span><strong id="checkoutTotal">0 ₾</strong></div><p class="checkout-disclaimer">ეს ფორმა ამჟამად მხოლოდ შეკვეთის მონაცემებს ამზადებს; საიტიდან ავტომატურად არ იგზავნება.</p><div class="checkout-actions"><button class="continue-shopping" id="cancelCheckout" type="button">უკან</button><button class="checkout" type="submit">მოთხოვნის მომზადება</button></div></form><div class="checkout-success" id="checkoutSuccess" hidden><div class="success-icon">✓</div><h3>მოთხოვნის მონაცემები მზადაა</h3><p>საიტი შეკვეთას მაღაზიას ჯერ არ უგზავნის. დაუკავშირდი მაღაზიას მონაცემების გადასაცემად.</p><div class="checkout-summary" id="checkoutSummary"></div><button class="checkout" id="finishCheckout" type="button">დასრულება</button></div></section></div><div class="compare-window" id="compareWindow" aria-hidden="true"><div class="compare-backdrop" data-close-compare></div><section class="compare-panel" role="dialog" aria-modal="true" aria-labelledby="compareHeading"><header class="checkout-heading"><div><h2 id="compareHeading">პროდუქტების შედარება</h2><p>შეადარე არჩეული პროდუქტები</p></div><button class="cart-close" id="closeCompare" type="button" aria-label="შედარების დახურვა">×</button></header><div class="compare-table-wrap"><table class="compare-table" id="compareTable"></table></div></section></div> <script>
+const products=[
+{name:'Razer RGB კლავიატურა',cat:'keyboard',brand:'Razer',image:'assets/razer-keyboard.png',price:89,desc:'Razer-ის გეიმინგ კლავიატურა მრავალფეროვანი RGB განათებით.'},
+{name:'HyperX RGB კლავიატურა',cat:'keyboard',brand:'HyperX',image:'assets/hyperx-keyboard.png',price:129,desc:'HyperX-ის სრული ზომის RGB გეიმინგ კლავიატურა.'},
+{name:'Logitech G RGB კლავიატურა',cat:'keyboard',brand:'Logitech G',image:'assets/logitech-keyboard.png',price:99,desc:'Logitech G-ის გეიმინგ კლავიატურა ფერადი განათებით.'},
+{name:'HyperX გეიმინგ მაუსი',cat:'mouse',brand:'HyperX',image:'assets/hyperx-mouse-black.png',colors:[{name:'შავი',image:'assets/hyperx-mouse-black.png'},{name:'თეთრი',image:'assets/hyperx-mouse-white.png'}],price:59,desc:'ერგონომიული მაუსი სწრაფი რეაქციით. აირჩიე შავი ან თეთრი ფერი.'},
+{name:'Razer გეიმინგ მაუსი',cat:'mouse',brand:'Razer',image:'assets/razer-mouse-black.png',colors:[{name:'შავი',image:'assets/razer-mouse-black.png'},{name:'თეთრი',image:'assets/razer-mouse-white.png'}],price:75,desc:'გეიმინგ მაუსი Razer-ის განათებით. აირჩიე შავი ან თეთრი ფერი.'},
+{name:'Logitech G გეიმინგ მაუსი',cat:'mouse',brand:'Logitech G',image:'assets/logitech-mouse-black.png',colors:[{name:'შავი',image:'assets/logitech-mouse-black.png'},{name:'თეთრი',image:'assets/logitech-mouse-white.png'},{name:'ვარდისფერი',image:'assets/logitech-mouse-pink.png'}],price:69,desc:'ზუსტი კონტროლი თამაშისა და მუშაობისთვის. აირჩიე შავი, თეთრი ან ვარდისფერი ფერი.'},
+{name:'HyperX გეიმინგ ყურსასმენი',cat:'headset',brand:'HyperX',image:'assets/hyperx-headset-black-red.png',colors:[{name:'შავი-წითელი',image:'assets/hyperx-headset-black-red.png'},{name:'თეთრი',image:'assets/hyperx-headset-white.png'}],price:119,desc:'მძლავრი ხმა და კომფორტული დიზაინი. აირჩიე შავი-წითელი ან თეთრი ფერი.'},
+{name:'Razer გეიმინგ ყურსასმენი',cat:'headset',brand:'Razer',image:'assets/razer-headset-green.png',colors:[{name:'მწვანე',image:'assets/razer-headset-green.png'},{name:'შავი',image:'assets/razer-headset-black.png'},{name:'თეთრი',image:'assets/razer-headset-white.png'}],price:99,desc:'Razer-ის გეიმინგ ყურსასმენი ჩაშენებული მიკროფონით. აირჩიე მწვანე, შავი ან თეთრი ფერი.'},
+{name:'Logitech G გეიმინგ ყურსასმენი',cat:'headset',brand:'Logitech G',image:'assets/logitech-headset-black.png',colors:[{name:'შავი',image:'assets/logitech-headset-black.png'},{name:'თეთრი',image:'assets/logitech-headset-white.png'},{name:'ვარდისფერი',image:'assets/logitech-headset-pink.png'}],price:139,desc:'კომფორტული გეიმინგ ყურსასმენი. აირჩიე შავი, თეთრი ან ვარდისფერი ფერი.'},
+{name:'Razer Seiren V3 Chroma',cat:'microphone',brand:'Razer',image:'assets/razer-seiren-theme.png',colors:[{name:'შავი',image:'assets/razer-seiren-theme.png'}],price:399,desc:'შავი კორპუსი RGB განათებით.'},
+{name:'HyperX QuadCast',cat:'microphone',brand:'HyperX',image:'assets/hyperx-quadcast-black.png',colors:[{name:'შავი',image:'assets/hyperx-quadcast-black.png'},{name:'თეთრი',image:'assets/hyperx-quadcast-white.png'}],price:449,desc:'გეიმინგისა და სტრიმინგისთვის. აირჩიე შავი ან თეთრი ფერი.'},
+{name:'Logitech G Yeti GX',cat:'microphone',brand:'Logitech G',image:'assets/logitech-yeti-gx-black.png',colors:[{name:'შავი',image:'assets/logitech-yeti-gx-black.png'},{name:'თეთრი',image:'assets/logitech-yeti-gx-white.png'}],price:499,desc:'სუფთა ხმა თამაშისა და სტრიმინგისთვის. აირჩიე შავი ან თეთრი ფერი.'},
+
+
+
+{name:'HyperX დიდი მაუსპადი',cat:'mousepad-large',brand:'HyperX',image:'assets/hyperx-mousepad-large.png',colors:[{name:'შავი',image:'assets/hyperx-mousepad-large.png'},{name:'წითელი',image:'assets/hyperx-mousepad-red-large.png'}],price:45,desc:'დიდი ზომის HyperX მაუსპადი. აირჩიე შავი ან წითელი დიზაინი.'},
+{name:'HyperX RGB მინი მაუსპადი',cat:'mousepad-mini',brand:'HyperX',image:'assets/hyperx-mousepad-rgb-mini.png',colors:[{name:'RGB განათება',image:'assets/hyperx-mousepad-rgb-mini.png'}],price:69,desc:'კომპაქტური HyperX მაუსპადი RGB განათების კონტურით.'},
+{name:'Razer RGB მინი მაუსპადი',cat:'mousepad-mini',brand:'Razer',image:'assets/razer-mousepad-rgb-mini.png',colors:[{name:'RGB განათება',image:'assets/razer-mousepad-rgb-mini.png'}],price:89,desc:'კომპაქტური Razer მაუსპადი მრავალფეროვანი RGB განათებით.'},
+{name:'Razer მინი მაუსპადი',cat:'mousepad-mini',brand:'Razer',image:'assets/razer-mousepad-mini.png',colors:[{name:'შავი',image:'assets/razer-mousepad-mini.png'}],price:39,desc:'კომპაქტური შავი Razer მაუსპადი მწვანე ლოგოთი.'},
+{name:'Razer დიდი მაუსპადი',cat:'mousepad-large',brand:'Razer',image:'assets/razer-mousepad-large.png',colors:[{name:'შავი',image:'assets/razer-mousepad-large.png'}],price:59,desc:'ფართო Razer მაუსპადი გეიმინგისთვის.'},
+{name:'Logitech G მინი მაუსპადი',cat:'mousepad-mini',brand:'Logitech G',image:'assets/logitech-mousepad-mini.png',colors:[{name:'შავი',image:'assets/logitech-mousepad-mini.png'}],price:39,desc:'კომპაქტური Logitech G მაუსპადი ყოველდღიური გამოყენებისთვის.'},
+{name:'Logitech G დიდი მაუსპადი',cat:'mousepad-large',brand:'Logitech G',image:'assets/logitech-mousepad-large.png',colors:[{name:'შავი',image:'assets/logitech-mousepad-large.png'}],price:59,desc:'ფართო Logitech G მაუსპადი მაუსისა და კლავიატურისთვის.'},
+{name:'HyperX მინი მაუსპადი',cat:'mousepad-mini',brand:'HyperX',image:'assets/hyperx-mousepad-mini.png',colors:[{name:'შავი',image:'assets/hyperx-mousepad-mini.png'},{name:'წითელი',image:'assets/hyperx-mousepad-red-mini.png'}],price:35,desc:'კომპაქტური HyperX მაუსპადი. აირჩიე შავი ან წითელი დიზაინი.'}
+];
+const brandSlides=[{brand:'RAZER',key:'Razer',product:'მაუსი • კლავიატურა • ყურსასმენი • მიკროფონი',accent:'#62ff9b'},{brand:'HyperX',key:'HyperX',product:'მაუსი • კლავიატურა • ყურსასმენი • მიკროფონი',accent:'#f472b6'},{brand:'Logitech G',key:'Logitech G',product:'მაუსი • კლავიატურა • ყურსასმენი • მიკროფონი',accent:'#9b8cff'}];
+let activeBrand=0,brandTimer=null;const brandSlide=document.getElementById('brandSlide'),brandDots=document.getElementById('brandDots');
+function showBrand(index){activeBrand=(index+brandSlides.length)%brandSlides.length;const b=brandSlides[activeBrand];brandSlide.style.setProperty('--brand-accent',b.accent);brandSlide.innerHTML=`<span class="brand-eyebrow">გეიმინგ პერიფერია</span><span class="brand-name">${b.brand}</span><span class="brand-product">${b.product}</span><span class="brand-hint">დააჭირე და ნახე ბრენდის ნივთები →</span>`;brandSlide.setAttribute('aria-label',`${b.brand} — ბრენდის ნივთების ნახვა`);brandDots.innerHTML=brandSlides.map((slide,i)=>`<button class="brand-dot${i===activeBrand?' active':''}" type="button" aria-label="${slide.brand}" aria-current="${i===activeBrand?'true':'false'}" data-brand-index="${i}"></button>`).join('');brandDots.querySelectorAll('button').forEach(dot=>dot.addEventListener('click',()=>showBrand(Number(dot.dataset.brandIndex))))}
+function startBrandTimer(){if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&!brandTimer)brandTimer=setInterval(()=>showBrand(activeBrand+1),3800)}function stopBrandTimer(){clearInterval(brandTimer);brandTimer=null}
+brandSlide.addEventListener('click',()=>openBrandProducts(brandSlides[activeBrand].key));document.getElementById('brandPrev').addEventListener('click',()=>showBrand(activeBrand-1));document.getElementById('brandNext').addEventListener('click',()=>showBrand(activeBrand+1));const brandCarousel=document.getElementById('brandCarousel');brandCarousel.addEventListener('pointerenter',stopBrandTimer);brandCarousel.addEventListener('pointerleave',startBrandTimer);brandCarousel.addEventListener('focusin',stopBrandTimer);brandCarousel.addEventListener('focusout',e=>{if(!brandCarousel.contains(e.relatedTarget))startBrandTimer()});showBrand(0);startBrandTimer();
+let cartItems=[],activeBrandFilter=null,activeCategoryFilter=null,catalogSearchTerm='' ,catalogSort='featured',currentCatalogFilter='all';let favoriteNames=new Set();try{favoriteNames=new Set(JSON.parse(localStorage.getItem('tsShopFavorites')||'[]'))}catch(error){favoriteNames=new Set()}let favoritesOnly=false,comparisonNames=[],comparisonNotice='';const grid=document.getElementById('productGrid');const shop=document.getElementById('shopWindow');const searchField=document.getElementById('productSearch'),sortSelect=document.getElementById('productSort');const shopSidebar=document.getElementById('shopSidebar'),mobileFilterQuery=window.matchMedia('(max-width:680px)');if(mobileFilterQuery.matches)shopSidebar.open=false;mobileFilterQuery.addEventListener('change',event=>{shopSidebar.open=!event.matches});const priceFloor=Math.min(...products.map(p=>p.price)),priceCeiling=Math.max(...products.map(p=>p.price));let appliedMinPrice=priceFloor,appliedMaxPrice=priceCeiling,priceFilterApplied=false;const minPriceSlider=document.getElementById('minPriceSlider'),maxPriceSlider=document.getElementById('maxPriceSlider'),priceFill=document.getElementById('priceFill');[minPriceSlider,maxPriceSlider].forEach(slider=>{slider.min=priceFloor;slider.max=priceCeiling});minPriceSlider.value=priceFloor;maxPriceSlider.value=priceCeiling;function syncPriceRange(which){let low=Number(minPriceSlider.value),high=Number(maxPriceSlider.value);if(low>high){if(which==='min'){minPriceSlider.value=high;low=high}else{maxPriceSlider.value=low;high=low}}document.getElementById('minPriceLabel').textContent=low;document.getElementById('maxPriceLabel').textContent=high;const span=priceCeiling-priceFloor||1;priceFill.style.left=((low-priceFloor)/span*100)+'%';priceFill.style.width=((high-low)/span*100)+'%'}minPriceSlider.addEventListener('input',()=>syncPriceRange('min'));maxPriceSlider.addEventListener('input',()=>syncPriceRange('max'));syncPriceRange();document.getElementById('applyPriceFilter').addEventListener('click',()=>{appliedMinPrice=Number(minPriceSlider.value);appliedMaxPrice=Number(maxPriceSlider.value);priceFilterApplied=appliedMinPrice>priceFloor||appliedMaxPrice<priceCeiling;document.getElementById('applyPriceFilter').classList.toggle('active',priceFilterApplied);render(document.querySelector('.cat.active')?.dataset.filter||'all')});
+function render(filter='all'){currentCatalogFilter=filter;let list=filter==='all'?products.slice():filter==='mousepad'?products.filter(p=>p.cat.startsWith('mousepad-')):products.filter(p=>p.cat===filter);if(activeBrandFilter)list=list.filter(p=>p.brand===activeBrandFilter);if(activeCategoryFilter)list=list.filter(p=>activeCategoryFilter==='mousepad'?p.cat.startsWith('mousepad-'):p.cat===activeCategoryFilter);if(priceFilterApplied)list=list.filter(p=>p.price>=appliedMinPrice&&p.price<=appliedMaxPrice);if(catalogSearchTerm){const query=catalogSearchTerm.trim().toLocaleLowerCase();list=list.filter(p=>(p.name+' '+p.brand+' '+p.desc).toLocaleLowerCase().includes(query))}if(favoritesOnly)list=list.filter(p=>favoriteNames.has(p.name));if(catalogSort==='price-low')list.sort((a,b)=>a.price-b.price);if(catalogSort==='price-high')list.sort((a,b)=>b.price-a.price);document.getElementById('productCount').textContent=list.length+' პროდუქტი';const favoritesToggle=document.getElementById('favoritesToggle');favoritesToggle.classList.toggle('active',favoritesOnly);favoritesToggle.setAttribute('aria-pressed',String(favoritesOnly));document.getElementById('favoriteCount').textContent=products.filter(p=>favoriteNames.has(p.name)).length;updateCompareBar();const categoryName={keyboard:'კლავიატურები',mouse:'მაუსები',headset:'ყურსასმენები',microphone:'მიკროფონები',mousepad:'მაუსპადი'}[activeCategoryFilter]||'პროდუქტები';document.getElementById('shopHeading').textContent=activeBrandFilter?activeBrandFilter+' — '+categoryName:'მაღაზია';const heading=document.getElementById('shopHeading');heading.classList.remove('brand-razer','brand-hyperx','brand-logitech');if(activeBrandFilter==='Razer')heading.classList.add('brand-razer');if(activeBrandFilter==='HyperX')heading.classList.add('brand-hyperx');if(activeBrandFilter==='Logitech G')heading.classList.add('brand-logitech');document.querySelector('.shop-title p').textContent=activeBrandFilter?activeBrandFilter+' — '+categoryName:'იპოვე შენი setup-ისთვის საუკეთესო პერიფერია';document.querySelectorAll('[data-shop-brand]').forEach(btn=>btn.classList.toggle('active',btn.dataset.shopBrand===activeBrandFilter));grid.innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-img"><button class="product-action favorite-action ${favoriteNames.has(p.name)?'active':''}" type="button" data-favorite="${p.name}" aria-label="რჩეულებში დამატება" aria-pressed="${favoriteNames.has(p.name)}">${favoriteNames.has(p.name)?'♥':'♡'}</button><button class="product-action compare-action ${comparisonNames.includes(p.name)?'active':''}" type="button" data-compare="${p.name}" aria-label="შედარებაში დამატება" aria-pressed="${comparisonNames.includes(p.name)}">${comparisonNames.includes(p.name)?'✓':'⇄'}</button>${p.image ? `<img src="${p.image}" alt="${p.name}" loading="lazy">` : p.icon}</div><div class="product-body"><span class="tag">${p.cat==='keyboard'?'კლავიატურა':p.cat==='mouse'?'მაუსი':p.cat==='headset'?'ყურსასმენი':p.cat==='microphone'?'მიკროფონი':p.cat==='camera'?'კამერა':p.cat==='mousepad-mini'?'მინი მაუსპადი':p.cat==='mousepad-large'?'დიდი მაუსპადი':'მაუსპადი'}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="product-meta"><span>📦 ${p.stockLabel||'მარაგი გადაამოწმე შეძენამდე'}</span><span>🛡️ ${p.warrantyLabel||'გარანტიის პირობები დააზუსტე'}</span></div><div class="bottom"><span class="price">${p.price} ₾</span><button class="add" data-add>+ კალათაში</button></div></div></article>`).join(''):'<div class="no-results">ამ ძიებით პროდუქტი ვერ მოიძებნა.</div>';grid.querySelectorAll('[data-favorite]').forEach(btn=>btn.addEventListener('click',event=>{event.stopPropagation();const name=btn.dataset.favorite;if(favoriteNames.has(name))favoriteNames.delete(name);else favoriteNames.add(name);try{localStorage.setItem('tsShopFavorites',JSON.stringify([...favoriteNames]))}catch(error){}render(currentCatalogFilter)}));grid.querySelectorAll('[data-compare]').forEach(btn=>btn.addEventListener('click',event=>{event.stopPropagation();toggleComparison(btn.dataset.compare)}));grid.querySelectorAll('[data-add]').forEach((b,index)=>b.addEventListener('click',e=>{e.stopPropagation();addToCart(list[index])}));grid.querySelectorAll('.product').forEach((card,index)=>card.addEventListener('click',()=>openProduct(list[index])));}
+let selectedProduct=null;
+function openProduct(product){selectedProduct=product;document.getElementById('detailName').textContent=product.name;document.getElementById('detailPrice').textContent=product.price+' ₾';document.getElementById('detailDescription').textContent=product.desc;document.getElementById('detailMeta').innerHTML='<div>📦 <strong>მარაგი:</strong> '+(product.stockLabel||'შეკვეთამდე გადაამოწმე')+'</div><div>🛡️ <strong>გარანტია:</strong> '+(product.warrantyLabel||'პირობები შეკვეთამდე დააზუსტე')+'</div>';const options=document.getElementById('colorOptions');const colors=(product.cat==='keyboard'||(product.cat.startsWith('mousepad-')&&!product.colors))?[{name:'შავი',image:product.image}]:product.colors||[{name:'შავი',image:product.image},{name:'თეთრი',image:product.image},{name:'წითელი',image:product.image},{name:'იასამნისფერი',image:product.image}];options.innerHTML=colors.map((color,index)=>`<button class="color-choice${index===0?' active':''}" data-color="${color.name}" data-image="${color.image||''}">${color.name}</button>`).join('');document.getElementById('selectedColor').textContent='არჩეული ფერი: '+colors[0].name;showProductImage(colors[0].image);options.querySelectorAll('.color-choice').forEach(btn=>btn.addEventListener('click',()=>{options.querySelectorAll('.color-choice').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById('selectedColor').textContent='არჩეული ფერი: '+btn.dataset.color;showProductImage(btn.dataset.image)}));document.getElementById('detailWindow').classList.add('open');}
+function showProductImage(image){document.getElementById('detailPhoto').innerHTML=image?`<img src="${image}" alt="${selectedProduct.name}">`:selectedProduct.icon;}
+function closeProduct(){document.getElementById('detailWindow').classList.remove('open');}
+searchField.addEventListener('input',()=>{catalogSearchTerm=searchField.value;render(currentCatalogFilter)});sortSelect.addEventListener('change',()=>{catalogSort=sortSelect.value;render(currentCatalogFilter)});function updateCompareBar(){const bar=document.getElementById('compareBar');bar.hidden=comparisonNames.length===0&&!comparisonNotice;document.getElementById('compareCount').textContent=comparisonNames.length;document.getElementById('compareStatus').textContent=comparisonNotice||(comparisonNames.length<2?'აირჩიე კიდევ ერთი პროდუქტი შესადარებლად':comparisonNames.length+' პროდუქტი მზადაა შესადარებლად');document.getElementById('openCompare').disabled=comparisonNames.length<2}
+function toggleComparison(name){comparisonNotice='';if(comparisonNames.includes(name))comparisonNames=comparisonNames.filter(item=>item!==name);else if(comparisonNames.length>=3)comparisonNotice='შედარებაში მაქსიმუმ 3 პროდუქტის დამატება შეიძლება';else comparisonNames.push(name);render(currentCatalogFilter)}
+function closeComparison(){const modal=document.getElementById('compareWindow');modal.classList.remove('open');modal.setAttribute('aria-hidden','true')}
+function openComparison(){const chosen=comparisonNames.map(name=>products.find(p=>p.name===name)).filter(Boolean);if(chosen.length<2)return;const categoryNames={keyboard:'კლავიატურა',mouse:'მაუსი',headset:'ყურსასმენი',microphone:'მიკროფონი',camera:'კამერა','mousepad-mini':'მინი მაუსპადი','mousepad-large':'დიდი მაუსპადი'};const rows=[['ბრენდი',p=>p.brand],['კატეგორია',p=>categoryNames[p.cat]||'მაუსპადი'],['ფასი',p=>p.price+' ₾'],['აღწერა',p=>p.desc],['მარაგი',p=>p.stockLabel||'შეკვეთამდე გადაამოწმე'],['გარანტია',p=>p.warrantyLabel||'პირობები დააზუსტე']];const table=document.getElementById('compareTable');table.innerHTML='<thead><tr><th>მახასიათებელი</th>'+chosen.map(p=>'<th><span class="compare-product-name">'+p.name+'</span><button class="compare-remove" type="button" data-remove-compare="'+p.name+'">ამოშლა</button></th>').join('')+'</tr></thead><tbody>'+rows.map((row,index)=>'<tr><th>'+row[0]+'</th>'+chosen.map(p=>'<td'+(index===2?' class="compare-price"':'')+'>'+row[1](p)+'</td>').join('')+'</tr>').join('')+'</tbody>';table.querySelectorAll('[data-remove-compare]').forEach(btn=>btn.addEventListener('click',()=>{comparisonNames=comparisonNames.filter(name=>name!==btn.dataset.removeCompare);comparisonNotice='';render(currentCatalogFilter);if(comparisonNames.length<2)closeComparison();else openComparison()}));const modal=document.getElementById('compareWindow');modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.getElementById('closeCompare').focus()}
+document.getElementById('favoritesToggle').addEventListener('click',()=>{favoritesOnly=!favoritesOnly;render(currentCatalogFilter)});document.getElementById('openCompare').addEventListener('click',openComparison);document.getElementById('clearCompare').addEventListener('click',()=>{comparisonNames=[];comparisonNotice='';render(currentCatalogFilter)});document.getElementById('closeCompare').addEventListener('click',closeComparison);document.querySelector('[data-close-compare]').addEventListener('click',closeComparison);function updateCartCount(){const count=cartItems.reduce((sum,item)=>sum+item.qty,0);document.getElementById('cartCount').textContent=count;document.querySelectorAll('.cartCount').forEach(el=>el.textContent=count)}
+function addToCart(product=selectedProduct){if(!product)return;const existing=cartItems.find(item=>item.product.name===product.name);if(existing)existing.qty++;else cartItems.push({product,qty:1});updateCartCount();if(document.getElementById('cartWindow').classList.contains('open'))renderCart()}
+function renderCart(){const list=document.getElementById('cartItems');const count=cartItems.reduce((sum,item)=>sum+item.qty,0);document.getElementById('cartSummary').textContent='პროდუქტები: '+count;const total=cartItems.reduce((sum,item)=>sum+item.product.price*item.qty,0);document.getElementById('cartTotal').textContent=total+' ₾';document.getElementById('checkoutBtn').disabled=count===0;if(!cartItems.length){list.innerHTML='<div class="cart-empty">კალათა ცარიელია.<br>დაამატე სასურველი პროდუქტი.</div>';return}list.innerHTML=cartItems.map((item,index)=>'<article class="cart-item">'+(item.product.image?'<img src="'+item.product.image+'" alt="'+item.product.name+'">':'<div class="cart-item-img">'+(item.product.icon||'🎮')+'</div>')+'<div><h3>'+item.product.name+'</h3><span class="cart-item-price">'+item.product.price+' ₾ / ცალი</span><div class="cart-item-actions"><button class="qty-btn" data-cart-action="decrease" data-index="'+index+'" aria-label="რაოდენობის შემცირება">−</button><span class="qty-value">'+item.qty+'</span><button class="qty-btn" data-cart-action="increase" data-index="'+index+'" aria-label="რაოდენობის გაზრდა">+</button></div></div><button class="remove-item" data-cart-action="remove" data-index="'+index+'">წაშლა</button></article>').join('');list.querySelectorAll('[data-cart-action]').forEach(btn=>btn.addEventListener('click',()=>{const index=Number(btn.dataset.index);const action=btn.dataset.cartAction;if(action==='increase')cartItems[index].qty++;if(action==='decrease'){cartItems[index].qty--;if(cartItems[index].qty<=0)cartItems.splice(index,1)}if(action==='remove')cartItems.splice(index,1);updateCartCount();renderCart()}))}
+function showCart(){renderCart();const modal=document.getElementById('cartWindow');modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.getElementById('closeCart').focus()}
+function closeCart(){const modal=document.getElementById('cartWindow');modal.classList.remove('open');modal.setAttribute('aria-hidden','true')}
+function openShop(){activeBrandFilter=null;activeCategoryFilter=null;catalogSearchTerm='' ;catalogSort='featured';searchField.value='';sortSelect.value='featured';priceFilterApplied=false;appliedMinPrice=priceFloor;appliedMaxPrice=priceCeiling;minPriceSlider.value=priceFloor;maxPriceSlider.value=priceCeiling;syncPriceRange();document.getElementById('applyPriceFilter').classList.remove('active');document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));render('all');shop.classList.add('open');document.body.classList.add('shop-open');document.getElementById('closeShop').focus()}
+function openBrandProducts(brand){activeBrandFilter=brand;activeCategoryFilter=null;document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));render('all');shop.classList.add('open');document.body.classList.add('shop-open');document.getElementById('closeShop').focus()}
+function closeShop(){shop.classList.remove('open');document.body.classList.remove('shop-open');document.getElementById('openShop').focus()}
+document.querySelectorAll('[data-shop-brand]').forEach(btn=>btn.addEventListener('click',()=>{activeBrandFilter=btn.dataset.shopBrand;activeCategoryFilter=null;document.querySelectorAll('.cat').forEach(cat=>cat.classList.toggle('active',cat.dataset.filter==='all'));render('all')}));document.querySelectorAll('.cat').forEach(btn=>btn.addEventListener('click',()=>{activeBrandFilter=null;activeCategoryFilter=null;document.querySelectorAll('.cat').forEach(b=>b.classList.remove('active'));btn.classList.add('active');render(btn.dataset.filter)}));document.querySelectorAll('[data-brand-category]').forEach(btn=>btn.addEventListener('click',e=>{e.stopPropagation();activeBrandFilter=btn.dataset.brandCategory;activeCategoryFilter=btn.dataset.category||'keyboard';document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b.dataset.filter===activeCategoryFilter));render(activeCategoryFilter);}));document.getElementById('closeDetail').addEventListener('click',closeProduct);document.getElementById('detailWindow').addEventListener('click',e=>{if(e.target.id==='detailWindow')closeProduct()});document.getElementById('detailAdd').addEventListener('click',()=>{addToCart(selectedProduct);closeProduct()});document.getElementById('openShop').addEventListener('click',openShop);document.getElementById('closeShop').addEventListener('click',closeShop);document.getElementById('cartBtn').addEventListener('click',showCart);document.getElementById('shopCartBtn').addEventListener('click',showCart);document.getElementById('closeCart').addEventListener('click',closeCart);document.getElementById('continueShopping').addEventListener('click',closeCart);document.querySelector('[data-close-cart]').addEventListener('click',closeCart);const checkoutWindow=document.getElementById('checkoutWindow'),checkoutForm=document.getElementById('checkoutForm'),checkoutSuccess=document.getElementById('checkoutSuccess');function closeCheckout(){checkoutWindow.classList.remove('open');checkoutWindow.setAttribute('aria-hidden','true')}function openCheckout(){if(!cartItems.length)return;checkoutForm.reset();checkoutForm.hidden=false;checkoutSuccess.hidden=true;document.getElementById('checkoutTotal').textContent=cartItems.reduce((sum,item)=>sum+item.product.price*item.qty,0)+' ₾';checkoutWindow.classList.add('open');checkoutWindow.setAttribute('aria-hidden','false');document.getElementById('checkoutName').focus()}document.getElementById('checkoutBtn').addEventListener('click',openCheckout);document.getElementById('closeCheckout').addEventListener('click',closeCheckout);document.getElementById('cancelCheckout').addEventListener('click',closeCheckout);document.querySelector('[data-close-checkout]').addEventListener('click',closeCheckout);document.getElementById('finishCheckout').addEventListener('click',closeCheckout);checkoutForm.addEventListener('submit',event=>{event.preventDefault();if(!checkoutForm.reportValidity())return;const name=document.getElementById('checkoutName').value.trim(),phone=document.getElementById('checkoutPhone').value.trim(),address=document.getElementById('checkoutAddress').value.trim(),note=document.getElementById('checkoutNote').value.trim(),items=cartItems.map(item=>item.product.name+' × '+item.qty).join('\n'),total=cartItems.reduce((sum,item)=>sum+item.product.price*item.qty,0);document.getElementById('checkoutSummary').textContent='სახელი: '+name+'\nტელეფონი: '+phone+'\nმისამართი: '+address+(note?'\nდამატებითი ინფორმაცია: '+note:'')+'\n\nშეკვეთა:\n'+items+'\n\nჯამი: '+total+' ₾';checkoutForm.hidden=true;checkoutSuccess.hidden=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeComparison();closeCheckout();closeCart();closeProduct();if(shop.classList.contains('open'))closeShop()}});function showCart(){renderCart();const modal=document.getElementById('cartWindow');modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.getElementById('closeCart').focus()}render();
+
+
+const featuredNames=['Razer გეიმინგ მაუსი','HyperX გეიმინგ ყურსასმენი','Logitech G RGB კლავიატურა'];
+const featuredLabels={keyboard:'კლავიატურა',mouse:'მაუსი',headset:'ყურსასმენი',microphone:'მიკროფონი'};
+const featuredList=featuredNames.map(n=>products.find(p=>p.name===n)).filter(Boolean);
+const featuredGrid=document.getElementById('featuredGrid');
+featuredGrid.innerHTML=featuredList.map(p=>`<article class="product featured-card"><div class="product-img"><span class="featured-badge">🔥 ჰიტი</span><img src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-body"><span class="tag">${featuredLabels[p.cat]||''}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="bottom"><span class="price">${p.price} ₾</span><button class="add" type="button" data-featured-add>+ კალათაში</button></div></div></article>`).join('');
+featuredGrid.querySelectorAll('.featured-card').forEach((card,i)=>{
+  card.addEventListener('click',()=>openProduct(featuredList[i]));
+  card.querySelector('[data-featured-add]').addEventListener('click',e=>{e.stopPropagation();addToCart(featuredList[i])});
+});
+document.getElementById('featuredAll').addEventListener('click',openShop);
+
+document.querySelectorAll('.navlinks a').forEach(a => a.addEventListener('click', () => { document.getElementById('menu-toggle').checked = false; }));
+
+</script>
+
+<a href="#header" class="top-btn">↑</a>
+
+
+
+<!-- Contact Popup -->
+<div class="contact-overlay" id="contactOverlay">
+    <div class="contact-box">
+        <button class="contact-close" onclick="closeContact()">×</button>
+
+        <h2>დაგვიკავშირდით</h2>
+        <p>კითხვა გაქვთ? მოგვწერეთ!</p>
+
+        <form id="contactForm">
+            <input
+                type="text"
+                placeholder="თქვენი სახელი"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="თქვენი მეილი"
+                required
+            >
+
+            <textarea
+                placeholder="თქვენი შეტყობინება"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit" class="send-btn">
+              შეტყობინების გაგზავნა
+            </button>
+        </form>
+
+        <p id="contactStatus" class="contact-status"></p>
+    </div>
+</div>
+
+<script>
+function openContact() {
+    document.getElementById("contactOverlay").style.display = "flex";
+}
+
+function closeContact() {
+    document.getElementById("contactOverlay").style.display = "none";
+}
+
+document.getElementById("contactOverlay").addEventListener("click", function(event) {
+    if (event.target === this) {
+        closeContact();
+    }
+});
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("contactStatus").textContent =
+        "Thank you! Your message has been received.";
+
+    this.reset();
+});
+</script>
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

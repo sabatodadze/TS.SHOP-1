@@ -1,0 +1,5 @@
+/* Starter build for the Tailwind utilities currently used in index.html.
+   Run npm run build:css to regenerate this file with the Tailwind CLI. */
+.min-h-screen{min-height:100vh}.mx-auto{margin-left:auto;margin-right:auto}.w-full{width:100%}.flex{display:flex}.grid{display:grid}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-\[1\.2fr_\.8fr\]{grid-template-columns:1.2fr .8fr}.items-center{align-items:center}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-\[42px\]{gap:42px}
+@media(max-width:850px){.max-\[850px\]\:grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.max-\[850px\]\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.max-\[850px\]\:min-h-0{min-height:0}}
+@media(max-width:560px){.max-\[560px\]\:grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}}
